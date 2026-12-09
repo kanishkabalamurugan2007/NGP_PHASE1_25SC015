@@ -1,1 +1,158 @@
+1. BY USING ESCAPE SEQENCE
+public class Main{
+    public static void main(String[] args){
+        System.out.println("NGP \"CS\" batch");                    O/P: NGP "CS" batch
+    }
+}  
 
+2. UNIT DIGIT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);                       O/P: 1234                        
+        int a = sc.nextInt();                                           4
+        System.out.println(a%10);
+    }
+}
+
+3. GET FLOAT INPUT FROM USER AND PRINT IT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);                        O/P: 2
+        float a = sc.nextFloat();                                        2.0
+        System.out.println(a);
+    }
+}
+
+4. FORMAT SPECIFIER
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        float a = sc.nextFloat();
+        System.out.printf("%.2f",a);                                O/P: 123.678                                                                      
+    }                                                                     123.68
+}
+
+5. GET CHARACTER INPUT FROM USER AND PRINT IT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);                        O/P: a
+        char c = sc.next().charAt(0);                                    a
+        System.out.println(c);                                    
+    }
+}      
+
+6. CHECK GIVEN NUMBER EQUALS TO ZERO
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);                        O/P: 5
+        int n = sc.nextInt();                                            Not Equal
+        if(n == 0)
+            System.out.println("Equal");
+        else
+            System.out.println("Not Equal");
+    }
+}    
+
+7. GREATEST OF TWO NUMBERS
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();                                        O/P: 42
+        if(a < b)                                                         45
+            System.out.println(b + " " + "is greater");                   45 is greater
+        else
+            System.out.println(a + " " + "is greater" );
+    }
+}
+
+8. FIND POSITIVE,NEGATIVE OR ZERO
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a > 0)
+            System.out.println("Positive");                           O/P: -16
+        else if(a < 0)                                                     Negative
+            System.out.println("Negative");
+        else
+            System.out.println("Zero");
+    }
+}
+
+9. DIVISIBLE BY 3 OR NOT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);                        O/P: 5
+        int a = sc.nextInt();                                            NOT DIVISIBLE BY 3 AND REMAINDER IS 2
+        if(a % 3 == 0)
+            System.out.println("DIVISIBLE BY 3");
+        else  
+            System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS " + a % 3);
+    }
+}
+
+10. DIVISIBLE BY 3,5 OR BOTH
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a % 3 == 0 && a %5 == 0)
+            System.out.print("HiHello");                            O/P: 15
+        else if(a % 5 == 0)                                              HiHello
+            System.out.println("Hello");
+        else if(a % 3 == 0)
+            System.out.println("Hi");
+    }
+}
+ANOTHER WAY:
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a % 3 == 0)
+            System.out.print("Hi");
+        if(a % 5 == 0)
+            System.out.print("Hello");
+    }
+}  
+
+11. LEAP YEAR OR NOT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int year = sc.nextInt();                                    O/P: 2028
+        if(year % 400 == 0 || year % 4 == 0 && year % 100 != 0)          2028 is a leap year
+            System.out.println(year + " " + "is a leap year");
+        else
+            System.out.println(year + " " + "ia not a leap year");
+    }
+}  
+
+12. UNIT
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int u = sc.nextInt();
+        if(u <= 100)
+        System.out.println("Rs: " +u*100 + "/unit");                
+        else if(u <= 200)
+        System.out.println("Rs: " + (1000 + ((u - 100) * 15)) + "/unit");
+        else if(u <= 300)
+        System.out.println("Rs: " + (2500+ ((u - 200) * 20)) + "/unit");
+        else if(u <= 400)
+        System.out.println("Rs: " + (4500 + ((u - 300) * 25)) + "/unit");
+    }
+} 
