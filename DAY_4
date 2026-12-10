@@ -47,4 +47,35 @@ class Main {
 		}
 	}
 }
+3.PRINT THE CONDITION OF ALL GIVEN NUMBER AS PRIME NUMBER OR NOT A PRIME NUMBER
 
+import java.util.*;
+
+class Main {
+	public static void main(String[] args) {
+		Scanner obj = new Scanner(System.in);
+
+		int n=obj.nextInt();
+		int m=obj.nextInt();
+
+		for(int j=5; j<=m; j++) {
+			int c=0;
+
+			for(int i=2; i<=j; i++) {
+
+				if(j%i==0) {
+					c++;
+					break;
+				
+			}
+		}
+		if (c==0)
+			System.out.println(j+" is a prime number");
+			
+		else
+		    System.out.println(j+"is not a prime number");
+		}
+
+	}
+
+}
