@@ -1,4 +1,4 @@
-COUNT THE NUMBER OF PRIME DIGITS
+1.COUNT THE NUMBER OF PRIME DIGITS
 import java.util.*;
 
 class Main {
@@ -21,5 +21,30 @@ class Main {
 		System.out.println(c);
 	}
 }
+2.TO FIND THE NUMBER IS PRIME NUMBER OR NOT
+import java.util.*;
 
+class Main {
+	public static void main(String[] args) {
+		Scanner obj = new Scanner(System.in);
+
+		int n=obj.nextInt();
+		int c=0;
+		if(n<=1)
+			return;
+		for(int i=2; i<=n/2; i++) {
+
+			if(i%n!=0) {
+				c++;
+
+
+				System.out.println("Not a prime number");
+				break;
+			}
+
+			if(c==0)
+				System.out.println("prime number");
+		}
+	}
+}
 
