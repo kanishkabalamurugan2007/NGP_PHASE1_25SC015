@@ -107,3 +107,171 @@ OUTPUT;
 * *    * *
 **      **
 **********
+
+
+
+ARRAY:
+Data Structures 
+• When memory is allocated continuously, the memory blocks are 
+organized in a systematic manner. 
+• Data from the program is stored in the main memory (RAM). To store 
+and access this data efficiently, it must be arranged in an organized way.  
+• The method of organizing and managing data in memory is called a Data 
+Structure. 
+Definition: 
+A Data Structure is a way of organizing, storing, and managing data in memory 
+so that it can be accessed and modified efficiently. 
+Array 
+The most basic and widely used data structure is the Array. 
+What is an Array? 
+An array is a collection of elements of the same data type stored in 
+contiguous memory locations.
+Scalar Variable 
+A scalar variable can store only one value. 
+int n; 
+float f; 
+double x; 
+char ch; 
+Variable Stores 
+n 
+f 
+x 
+One integer 
+One float 
+One double 
+Variable Stores 
+ch 
+Array 
+int a[]=new int[5]; 
+One character 
+Stores 5 integer values using a single variable name.
+Advantages of Array 
+1. Stores multiple values using one variable name.  
+2. Memory is allocated continuously.  
+3. Easy access using index values.  
+4. Reduces the number of variables.  
+Syntax: 
+
+
+
+1.PRINT THE ARRAY
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n= obj.nextInt();
+        int arr[]=new int[n];
+        
+        for(int i=0;i<n;i++)
+        arr[i]=obj.nextInt();
+        for(int i=0;i<n;i++)
+        
+        System.out.print(arr[i]+ " ");
+        
+    }
+}
+
+OUTPUT:
+3
+10 20 30
+10 20 30 
+
+2.SUM OF ARRAY
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n= obj.nextInt();
+        int arr[]=new int[n];
+        int sum=0;
+        for(int i=0;i<n;i++)
+        arr[i]=obj.nextInt();
+        for(int i=0;i<n;i++)
+        sum=sum+arr[i];
+        System.out.print("Sum of the array "+sum);
+        
+    }
+}
+
+OUTPUT:
+2
+30 40
+Sum of the array 70
+
+3.ODD OR EVEN NUMBER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n= obj.nextInt();
+        int arr[]=new int[n];
+        int ec = 0;
+        int oc = 0;
+        for(int i=0;i<n;i++){
+        arr[i]=obj.nextInt();
+        if(arr[i]%2==0)
+        ec++;
+        else
+        oc++;
+        }
+        System.out.println(ec);
+        System.out.println(oc);
+        
+    }
+}
+
+OUTPUT:
+4
+23 43 54 65
+1
+3
+
+
+4.REVERSE THE NUMBER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n= sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+        arr[i] =sc.nextInt();
+        for(int i = n-1;i>=0;i--)
+        
+
+        System.out.print(arr[i] +" ");
+        
+    }
+}  
+
+OUTPUT:
+3 
+76 45 43
+43 45 76 
+
+
+5.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n= sc.nextInt();
+        int arr[] = new int[n];
+        int sum=0;
+        for(int i=0;i<n;i++){
+        arr[i] =sc.nextInt();
+        
+        if((arr[i]%2==0)&&(arr[i]%3==0))
+        sum=sum+arr[i];
+        }
+    System.out.println("Sum of array is :" +sum);
+    float avg = sum/n;
+    System.out.printf("%.2f",avg);
+    }
+}  
+
+OUTPUT:
+5
+2 4 6 24 36
+Sum of array is :66
+13.00
