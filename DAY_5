@@ -1,0 +1,109 @@
+1.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n= sc.nextInt();
+        int c,r;
+        for(r=0;r<n;r++,System.out.println()){
+
+            for(c=0;c<n;c++)
+            if((r==0)||(r==n-1)||(c==0)||(c==n-1))
+            
+            System.out.print("*");
+            else
+            System.out.print(" ");    
+        }
+    }
+}
+OUTPUT:
+4
+****
+*  *
+*  *
+****
+
+
+2.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n= sc.nextInt();
+        int c,r;
+        for(r=0;r<n;r++,System.out.println()){
+
+            for(c=0;c<n;c++)
+            if((r==c)||(r+c==n-1))
+            System.out.print("*");
+            else
+            System.out.print(" ");    
+        }
+    }
+}
+OUTPUT;
+5
+*   *
+ * * 
+  *  
+ * * 
+*   *
+
+
+3.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n= sc.nextInt();
+        int c,r;
+        for(r=0;r<n;r++,System.out.println()){
+
+            for(c=0;c<n;c++)
+            if((r+c)%2==0)
+            System.out.print("0");
+            else
+            System.out.print("1");    
+        }
+    }
+}
+OUTPUT:
+4
+0101
+1010
+0101
+1010
+
+
+5.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n= sc.nextInt();
+        int c,r;
+        for(r=0;r<n;r++,System.out.println()){
+
+            for(c=0;c<n;c++)
+            if((r==c)||(r+c==n-1)||(r==0)||(r==n-1)||(c==0)||(c==n-1))
+            
+
+            
+            System.out.print("*");
+            else
+            System.out.print(" ");    
+        }
+    }
+}
+OUTPUT;
+10
+**********
+**      **
+* *    * *
+*  *  *  *
+*   **   *
+*   **   *
+*  *  *  *
+* *    * *
+**      **
+**********
