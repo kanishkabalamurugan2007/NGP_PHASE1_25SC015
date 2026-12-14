@@ -286,3 +286,41 @@ OUTPUT:
 dad
 dad
 pallindrom
+
+14.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj=new Scanner(System.in);
+		String s1= obj.nextLine();
+		String s2= obj.nextLine();
+		StringBuilder obj1=new StringBuilder(s1);
+		obj1.append(s2);
+		System.out.print(obj1);
+		
+	}
+}
+
+OUTPUT:
+kani
+shka
+kanishka
+
+15.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s1= sc.nextLine();
+		int i=sc.nextInt();
+		StringBuilder str=new StringBuilder(s1);
+		str.deleteCharAt(i);
+		System.out.print(str);
+	}
+}
+OUTPUT:
+kani
+2
+kai
