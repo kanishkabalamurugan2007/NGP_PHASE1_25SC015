@@ -1,0 +1,288 @@
+STRING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String s= sc.nextLine();
+		System.out.println(s);
+	}
+}
+
+OUTPUT:
+KANISHKA
+KANISHKA
+
+2.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    String s= obj.nextLine();
+	    int c=0;
+	    for(char ch:s.toCharArray())
+	    c++;
+		System.out.println(c);
+	}
+}
+OUTPUT:
+KANISHKA SUB KIHT  YHA     THA YASWINI
+24
+
+
+3.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    String s= obj.nextLine().trim();
+	    int w=0;
+	    for(char ch:s.toCharArray()){
+	        if(ch ==' ')
+	        w++;
+	    }
+		System.out.println("No of Words:" +(w+1));
+	}
+}
+OUTPUT:
+hh ii hello
+No of Words:2
+
+
+4.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    String s= obj.nextLine().trim();
+	    int c=0;
+	    int w=0;
+	    for(char ch:s.toCharArray()){
+	        if(ch =='A'|| ch=='E'||ch=='I'||ch=='O'||ch=='U'||ch =='a'|| ch=='e'||ch=='i'||ch=='o'||ch=='u')
+	        c++;
+	    else
+	    w++;
+	    
+	}
+		System.out.println("vowels count: " + c);
+		System.out.println("consonants count: " + w);
+		
+	}
+}
+
+OUTPUT:
+KANISHKA
+vowels count: 3
+consonants count: 5
+
+5.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    String s= obj.nextLine().toUpperCase();
+	    int c=0;
+	    int w=0;
+	    for(char ch:s.toCharArray()){
+	        if(ch =='A'|| ch=='E'||ch=='I'||ch=='O'||ch=='U')
+	        c++;
+	    else
+	    w++;
+	    
+	}
+		System.out.println("vowels count: " + c);
+		System.out.println("consonants count: " + w);
+		
+	}
+}
+
+OUTPUT:
+kanishka
+vowels count: 3
+consonants count: 5
+
+6.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    String s= obj.nextLine();
+	    for(char ch:s.toCharArray()){
+	        ch=(char)(ch+32);
+	        
+	        	System.out.print(ch);
+	    }
+		
+		
+	}
+}
+
+OUTPUT:
+KANISHAK  KA
+kanishka
+
+7.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    String s= obj.nextLine();
+	    for(char ch:s.toCharArray()){
+	        ch=(char)(ch-32);
+	        
+	        	System.out.print(ch);
+	    }
+		
+		
+	}
+}
+OUTPUT:
+kanihska
+KANIHSKA
+
+8.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj=new Scanner(System.in);
+		String s= obj.nextLine();
+		for(char ch:s.toCharArray()) {
+			if(ch>='A'&& ch <='Z'){
+				ch=(char)(ch+32);
+			System.out.print(ch);
+		}
+		else if(ch>='a'&& ch <='z') {
+			ch=(char)(ch-32);
+			System.out.print(ch);
+		} else
+
+			System.out.print(ch);
+	}
+
+}
+}
+OUTPUT:
+Kano ishkaBalamurugan
+kANISHKAbALAMURUGAN
+
+9.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj=new Scanner(System.in);
+		String s= obj.nextLine();
+		String rev=" ";
+		for(char ch:s.toCharArray()) {
+			rev = ch+rev;
+		}
+		System.out.print(rev);
+
+
+	}
+}
+OUTPUT:
+kanishka
+akhsinak 
+
+10.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj=new Scanner(System.in);
+		String s= obj.nextLine();
+		int arr[] = new int[256];
+		for(char ch:s.toCharArray()) {
+		    arr[ch]++;
+		}
+		for(int i = 0;i<256;i++){
+		    if(arr[i]==1){
+		        System.out.print((char)i);
+		    }
+		}
+	}
+}
+OUTPUT:
+kanishka
+hins
+
+11.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj=new Scanner(System.in);
+		String s= obj.nextLine();
+		int arr[] = new int[256];
+		for(char ch:s.toCharArray()) {
+		    arr[ch]++;
+		}
+		for(int i = 0;i<256;i++){
+		    if(arr[i]>1){
+		        System.out.print((char)i);
+		    }
+		}
+	}
+}
+
+OUTPUT:
+KAK NISHKA
+AK
+
+12.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj=new Scanner(System.in);
+		String s= obj.nextLine();
+		int arr[] = new int[256];
+		for(char ch:s.toCharArray()){
+		    arr[ch]++;
+		}
+		for(int i = 0;i<256;i++){
+		    if(arr[i]>0){
+		        System.out.println((char)i + " " + arr[i]);
+		    }
+		}
+	}
+}
+
+OUTPUT:
+hello
+e 1
+h 1
+l 2
+o 1
+
+13.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj=new Scanner(System.in);
+		String s= obj.nextLine();
+		String rev="";
+		
+		for(char ch:s.toCharArray()){
+		    rev=ch+rev;
+		}
+		    System.out.println(rev);
+		if(s.equals(rev))
+		System.out.println("pallindrom");
+		else
+		System.out.println("Not pallindrom");
+	}
+}
+OUTPUT:
+dad
+dad
+pallindrom
