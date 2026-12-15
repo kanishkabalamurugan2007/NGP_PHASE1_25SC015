@@ -1,1 +1,102 @@
+SEARCHING AND SORTING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n= sc.nextInt();
+	    int arr[]=new int[n];
+	    for(int i=0;i<n;i++)
+	    arr[i]=sc.nextInt();
+	    int t= sc.nextInt();
+	    int low=0;
+	    int flag =0;
+	    int high = n-1;
+	    while(low<=high)
+	    {
+	        int mid=(low+high)/2;
+	        if(arr[mid]==t)
+	        {
 
+	            flag=1;
+	            System.out.print("Element Found");
+	            break;
+	            
+	        }
+	        else if(arr[mid]<t)
+	        low=mid+1;
+	        else
+	        high=mid-1;
+	        
+	    }
+	    if(flag==0)
+	    System.out.print("Element not Found");
+	}
+}
+
+OUTPUT:
+5
+1 2 3 4 5 
+4
+Element Found
+
+2.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj= new Scanner(System.in);
+		int n= obj.nextInt();
+		int arr[]=new int[n];
+		for(int i=0; i<n; i++)
+			arr[i]=obj.nextInt();
+		for(int i=0; i<n-i; i++)
+		{
+			for(int j=0; j<n-1-i; j++)
+			{
+				if(arr[j]>arr[j+1])
+				{
+					int temp=arr[j];
+					arr[j]=arr[j+1];
+					arr[j+1]=temp;
+				}
+			}
+		}
+		for(int i=0;i<n;i++)
+		System.out.print(arr[i]+" ");
+	}
+}
+
+OUTPUT:
+5
+5 6 7 9 6 
+5 6 6 7 9 
+
+3.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj= new Scanner(System.in);
+		int n= obj.nextInt();
+		int arr[]=new int[n];
+		for(int i=0; i<n; i++)
+		arr[i]=obj.nextInt();
+		for(int i=0; i<n-1; i++)
+		{
+		    int mind=i;
+			for(int j=i+1; j<n; j++)
+			{
+				if(arr[j]<arr[mind])
+				mind=j;
+				{
+					int temp=arr[j];
+					arr[j]=arr[mind];
+					arr[mind]=temp;
+				}
+			}
+		}
+		for(int i=0;i<n;i++)
+		System.out.print(arr[i]+" ");
+	}
+}
