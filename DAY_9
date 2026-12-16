@@ -1,1 +1,90 @@
+OOPS CONCEPT:
 
+1.
+class Main{
+    Main(){
+        System.out.println("kanishka");
+    }
+    public static void main(String[] args){
+        Main m=new Main();
+        System.out.println("Sashwinth");
+    }
+}
+OUTPUT:
+kanishka
+Sashwinth
+
+
+2.
+class Main {
+	int a;
+	String b;
+	Main() {
+		System.out.println(a+" "+b);
+	}
+
+
+	public static void main(String[] args) {
+		Main m=new Main();
+	}
+
+}
+
+OUTPUT:
+0 null
+3.LENGTH BREATH
+import java.util.*;
+class Main {
+	int length;
+	int breadth;
+	Main(int l,int b) {
+		this.length=l;
+		this.breadth=b;
+
+	}
+	void display() {
+		System.out.println(length*breadth);
+
+	}
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int l=sc.nextInt();
+		int b=sc.nextInt();
+		Main m=new Main(l,b);
+		m.display();
+	}
+}
+
+OUTPUT:
+8 4
+32
+
+4.Calculate Simple Interest
+Question: Initialize principal, rate and time using a constructor.
+
+import java.util.*;
+class Main {
+	float principal;
+	float rate;
+	float time;
+	Main(float p,float r,float t) {
+		this.principal=p;
+		this.rate=r;
+		this.time=t;
+	}
+	void display() {
+		System.out.println((principal*rate*time)/100);
+	}
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		float p=sc.nextInt();
+		float r=sc.nextInt();
+		float t=sc.nextInt();
+		Main m=new Main(p,r,t);
+		m.display();
+	}
+}
+
+OUTPUT:
+3 4 5
+0.6
