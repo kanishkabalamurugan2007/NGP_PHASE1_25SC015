@@ -1,1 +1,29 @@
+INHERITANCE
+1.
+class Grandfather
+{
+    void gen1()
+    {
+        System.out.println("Silver");
+        
+    }
+}
+class Father extends Grandfather
+{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main(String[] args) {
+        Father f=new Father();
+        f.gen2();
+        f.gen1();
+    }
+}
+
+OUTPUT:
+Gold
+Silver
 
