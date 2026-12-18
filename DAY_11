@@ -311,3 +311,74 @@ Enter height
 78.5
 56.0
 56.0
+
+
+6.
+
+class Vehicles{
+    abstract void start();
+}
+class Car extends Vehicles{
+    void start()
+    {
+        System.out.println("car starts by using key");
+        
+    }
+}
+class Bike extends Vehicles{
+    void start()
+    {
+        System.out.println("Bike starts by using selfstart");
+        
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Car obj1=new Car();
+        obj1.start();
+        Bike obj2=new Bike();
+        obj2.start();
+        //Vehicle obj3=new Vehicle();
+        //obj3.start();
+    }
+}
+
+OUTPUT:
+Main.java:1: error: Vehicles is not abstract and does not override abstract method start() in Vehicles
+class Vehicles{
+^
+1 error
+
+7.
+abstract class Vehicles{
+    abstract void start();
+}
+class Car extends Vehicles{
+    void start()
+    {
+        System.out.println("car starts by using key");
+        
+    }
+}
+class Bike extends Vehicles{
+    void start()
+    {
+        System.out.println("Bike starts by using selfstart");
+        
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Car obj1=new Car();
+        obj1.start();
+        Bike obj2=new Bike();
+        obj2.start();
+        //Vehicle obj3=new Vehicle();
+        //obj3.start();
+    }
+}
+
+
+OUTPUT:
+car starts by using key
+Bike starts by using selfstart
