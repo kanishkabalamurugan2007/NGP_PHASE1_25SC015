@@ -1,1 +1,528 @@
 
+1.
+import java.util.*;
+class Main{
+    public static void main(String[]args) {
+        ArrayList obj=new ArrayList();
+        obj.add(10);
+        obj.add(20);
+        obj.add(3.5);
+        obj.add('a');
+        obj.add("hello");
+        
+        System.out.println(obj);
+    }
+}
+OUTPUT:
+[10, 20, 3.5, a, hello]
+-----------------------------------------------------------------------------------------------------------------------------
+
+2.
+import java.util.*;
+class Main{
+    public static void main(String[]args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+    }
+}
+
+OUTPUT:
+5
+2 4 2 1 1 
+[2, 4, 2, 1, 1]
+----------------------------------------------------------------------------------------------------------------------------------
+
+3.
+import java.util.*;
+class Main{
+    public static void main(String[]args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        obj.add(10);
+        obj.add(20);
+        obj.add(2.5);
+        System.out.println(obj);
+    }
+}
+
+OUTPUT:
+[10, 20, 2.5]
+------------------------------------------------------------------------------------------------------------------------------------
+
+4.
+import java.util.*;
+class Main{
+    public static void main(String[]args) {
+        ArrayList<Integer> obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        obj.add(10);
+        obj.add(20);
+        obj.add(2.5);
+        System.out.println(obj);
+    }
+}
+
+OUTPUT:
+Main.java:8: error: incompatible types: double cannot be converted to Integer
+        obj.add(2.5);
+                ^
+Note: Main.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+1 error
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+5.
+import java.util.*;
+class Main{
+    public static void main(String[]args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+    }
+}
+
+OUTPUT:
+5
+101    20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 50, 20, 30, 40, 50]
+30
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+6.
+import java.util.*;
+class Main{
+    public static void main(String[]args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+        obj.set(1,100);
+        System.out.println(obj);
+        obj.remove(5);
+        System.out.println(obj);
+    }
+}
+
+OUTPUT:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 50, 20, 30, 40, 50]
+30
+[10, 100, 20, 30, 40, 50]
+[10, 100, 20, 30, 40]
+--------------------------------------------------------------------------------------------------------------------------------------------------
+7.
+import java.util.*;
+class Main{
+    public static void main(String[]args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+        obj.set(1,100);
+        System.out.println(obj);
+        obj.remove(5);
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(100));
+          System.out.println(obj);
+          System.out.println(obj.size());
+    }
+}
+
+OUTPUT:
+5
+10 20 304    40 5- 0
+[10, 20, 30, 40, 50]
+[10, 50, 20, 30, 40, 50]
+30
+[10, 100, 20, 30, 40, 50]
+[10, 100, 20, 30, 40]
+[10, 20, 30, 40]
+4
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+8.
+import java.util.*;
+class Main{
+    public static void main(String[]args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+        obj.set(1,100);
+        System.out.println(obj);
+        obj.remove(5);
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(100));
+          System.out.println(obj);
+          System.out.println(obj.size());
+          System.out.println(obj.contains(10));
+          
+          obj.clear();
+          System.out.println(obj);
+          System.out.println(obj.isEmpty());
+    }
+}
+
+OUTPUT:
+5
+01  10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 50, 20, 30, 40, 50]
+30
+[10, 100, 20, 30, 40, 50]
+[10, 100, 20, 30, 40]
+[10, 20, 30, 40]
+4
+true
+[]
+true
+---------------------------------------------------------------------------------------------------------------------------------------------------
+9.
+import java.util.*;
+class Main{
+    public static void main(String[]args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        
+        System.out.println(obj);
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+        obj.set(1,100);
+        System.out.println(obj);
+        obj.remove(5);
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(100));
+          System.out.println(obj);
+          System.out.println(obj.size());
+          System.out.println(obj.contains(10));
+          
+          //obj.clear();
+          System.out.println(obj);
+          System.out.println(obj.isEmpty());
+          System.out.println(obj.indexOf(10));
+          System.out.println(obj.lastIndexOf(10));
+    }
+}
+
+OUTPUT:
+5
+10 23   0 30 40 50' 
+[10, 20, 30, 40, 50]
+[10, 50, 20, 30, 40, 50]
+30
+[10, 100, 20, 30, 40, 50]
+[10, 100, 20, 30, 40]
+[10, 20, 30, 40]
+4
+true
+[10, 20, 30, 40]
+false
+0
+0
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+10.
+1. add()
+Used to add elements to the LinkedList.
+obj.add(10);
+obj.add(20);
+Output
+ 
+[10, 20]
+2. addFirst()
+Adds element at the beginning.
+obj.addFirst(5);
+Output
+[5, 10, 20]
+3. addLast()
+Adds element at the end.
+obj.addLast(30);
+Output
+[5, 10, 20, 30]
+4. get()
+Access a specific index element.
+obj.get(1);
+Output
+10
+5. getFirst()
+Returns the first element.
+obj.getFirst();
+Output
+5
+6. getLast()
+Returns the last element.
+obj.getLast();
+Output
+30
+7. set()
+Used to update/replace an element.
+obj.set(1, 100);
+Output
+[5, 100, 20, 30]
+8. remove()
+Removes element using index.
+obj.remove(2);
+Output
+[5, 100, 30]
+9. removeFirst()
+Removes the first element.
+obj.removeFirst();
+Output
+[100, 30]
+10. removeLast()
+Removes the last element.
+obj.removeLast();
+Output
+[100]
+11. contains()
+Checks whether element exists or not.
+obj.contains(100);
+Output
+true
+12. size()
+Returns total number of elements.
+obj.size();
+Output
+1
+13. clear()
+Removes all elements from the LinkedList.
+obj.clear();
+14. isEmpty()
+Checks whether list is empty.
+obj.isEmpty();
+
+import java.util.*;
+class Main {
+	public static void main(String[]args) {
+		LinkedList obj=new LinkedList();
+
+		Scanner sc=new Scanner(System.in);
+
+		int n=sc.nextInt();
+		for(int i=0; i<n; i++) {
+			obj.add(sc.nextInt());
+		}
+		System.out.println("THE LINKED LIST CREATED IS"+obj);
+		obj.addFirst(5);
+		System.out.println("AFTER ADDING 5 TO THE FIRST INDEX"+obj);
+		obj.addLast(30);
+		System.out.println("AFTER ADDING 30 TO THE LAST INDEX"+obj);
+		
+		System.out.println(obj.get(1));
+		System.out.println(obj.getFirst());
+		System.out.println(obj.getLast());
+		
+		obj.set(1, 100);
+		System.out.println(obj);
+		
+		obj.remove(2);
+		System.out.println(obj);
+		
+		obj.removeFirst();
+		System.out.println(obj);
+		
+		obj.removeLast();
+		System.out.println(obj);
+		
+		obj.contains(100);
+		System.out.println(obj);
+		
+		System.out.println(obj.size());
+		
+		obj.clear();
+		System.out.println(obj);
+		
+		obj.isEmpty();
+		System.out.println(obj);
+
+	}
+}
+
+OUTPUT:
+5
+10 20 30 4, 0 50
+THE LINKED LIST CREATED IS[10, 20, 30, 40, 50]
+AFTER ADDING 5 TO THE FIRST INDEX[5, 10, 20, 30, 40, 50]
+AFTER ADDING 30 TO THE LAST INDEX[5, 10, 20, 30, 40, 50, 30]
+10
+5
+30
+[5, 100, 20, 30, 40, 50, 30]
+[5, 100, 30, 40, 50, 30]
+[100, 30, 40, 50, 30]
+[100, 30, 40, 50]
+[100, 30, 40, 50]
+4
+[]
+[]
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+11.
+import java.util.*;
+class Students {
+	public static void main(String[]args) {
+
+		Scanner sc=new Scanner(System.in);
+		ArrayList <Integer>m=new ArrayList();
+		int Total=0;
+		int n=sc.nextInt();
+		
+		System.out.println("Enter"+n+"Student Marks");
+		
+		for(int i=0;i<n;i++){
+		    m.add(sc.nextInt());
+		}
+		for(int marks:m){
+		    System.out.println(marks+"");
+		    System.out.println();
+		    
+		    Total+=marks;
+		}
+		System.out.println();
+		double avg=(double)Total/n;
+		System.out.println(avg);
+
+	}
+}
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+12.
+Scenario: Supermarket Billing System
+A supermarket wants to develop a Java application to calculate customers' shopping bills. The application should collect the prices of 5 products and calculate the total amount, discount and final bill.
+Problem Statement
+Create a Java program using a class called Shopping.
+6. Calculate the discount based on the following conditions:
+Total purchase amount	Discount
+Below ₹1,000	        No discount
+₹1,000 – ₹2,999	          10%
+₹3,000 – ₹4,999	          15%
+₹5,000 and above	  20%
+Sample Input
+Enter 5 product prices:
+
+500
+1200
+800
+1500
+1000
+
+
+Expected Output
+Product Prices:
+
+500
+1200
+800
+1500
+1000
+
+Total Amount: Rs. 5000
+
+Discount: 20%
+
+Discount Amount: Rs. 1000
+
+Final Bill Amount: Rs. 4000
+
+
+{
+	public static void main(String[]args) {
+	    
+		ArrayList <Integer>obj=new ArrayList();
+		Scanner sc=new Scanner(System.in);
+		int sum=0;
+		double discount=0;
+		int n=sc.nextInt();
+		
+		System.out.println("Enter"+n+"Product Prices: ");
+		
+		for(int i=0;i<n;i++){
+		    obj.add(sc.nextInt());
+		}
+		System.out.println("Product Prices: ");
+		for(int prices:obj){
+		    System.out.println(prices);
+		    sum=sum+prices;
+		}
+		System.out.println("Total Amount: Rs "+sum);
+		if(sum<1000){
+		discount=0;
+		System.out.println("Discount: No discount");
+		}
+		if(sum>=1000 &&sum<=2999){
+		discount=0.10;
+		System.out.println("Discount: 10%");
+		}
+		if(sum<3000 &&sum<=4999){
+		discount=0.15;
+		System.out.println("Discount: 15%");
+		}
+		if(sum<5000){
+		discount=0.20;
+		System.out.println("Discount: 20%");
+		}
+		System.out.println("Discount amount: Rs."+(int) (sum*discount));
+		System.out.println("Discount amount: Rs."+(int)(sum-sum*discount));
+
+	}
+}
+
+OUTPUT:
+5
+Enter5Product Prices: 
+500 1200 800 1500 1000
+Product Prices: 
+500
+1200
+800
+1500
+1000
+Total Amount: Rs 5000
+Discount amount: Rs.0
+Discount amount: Rs.5000
