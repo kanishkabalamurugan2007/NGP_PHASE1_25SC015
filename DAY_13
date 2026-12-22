@@ -624,3 +624,41 @@ q.add(20);
 q.add(30);
 q.clear();
 
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Queue<Integer> q = new LinkedList<>();
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+
+		for(int i=0; i<n; i++) {
+			q.add(sc.nextInt());
+		}
+
+		System.out.println(q.offer(50));
+		System.out.println(q.remove(20));
+		System.out.println(q);
+		System.out.println(q.poll());
+		System.out.println(q);
+		System.out.println(q.element());
+		System.out.println(q.peek());
+		System.out.println(q.isEmpty());
+		System.out.println(q.size());
+		System.out.println(q.contains(10));
+
+	}
+}
+
+OUTPUT:
+5
+10 2- 0 30 40 50
+true
+true
+[10, 30, 40, 50, 50]
+10
+[30, 40, 50, 50]
+30
+30
+false
+4
+false
