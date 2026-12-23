@@ -662,3 +662,109 @@ true
 false
 4
 false
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+QUEUE
+
+import java.util.*;
+class Main {
+public static void main(String[] args) {
+Queue<Integer> q=new LinkedList<>();
+Scanner sc=new Scanner(System.in);
+int n=sc.nextInt();
+for(int i=0; i<n; i++) {
+q.add(sc.nextInt());
+}
+System.out.println(q);
+q.add(30);
+q.offer(40);
+System.out.println(q);
+System.out.println(q.peek());
+System.out.println(q.element());
+q.poll();
+System.out.println(q);
+q.remove();
+System.out.println(q);
+System.out.println(q.contains(10));
+System.out.println(q.size());
+System.out.println(q.isEmpty());
+System.out.println(q.toArray().length);
+q.addAll(Arrays.asList(50,60));
+System.out.println(q);
+q.remove(50);
+System.out.println(q);
+q.clear();
+System.out.println(q);
+System.out.println(q.isEmpty());
+}
+}
+OUTPUT:
+5
+1 2 3 4 5
+[1, 2, 3, 4, 5]
+[1, 2, 3, 4, 5, 30, 40]
+1
+1
+[2, 3, 4, 5, 30, 40]
+[3, 4, 5, 30, 40]
+false
+5
+false
+5
+[3, 4, 5, 30, 40, 50, 60]
+[3, 4, 5, 30, 40, 60]
+[]
+true
+_______________________________________________________________
+PRIORITY QUEUE
+
+import java.util.*;
+class Main {
+public static void main(String[] args) {
+PriorityQueue<Integer> pq=new PriorityQueue<>();
+Scanner sc=new Scanner(System.in);
+int n=sc.nextInt();
+for(int i=0; i<n; i++) {
+pq.add(sc.nextInt());
+}
+System.out.println(pq);
+pq.add(30);
+pq.offer(40);
+System.out.println(pq);
+System.out.println(pq.peek());
+System.out.println(pq.element());
+pq.poll();
+System.out.println(pq);
+pq.remove();
+System.out.println(pq);
+System.out.println(pq.contains(10));
+System.out.println(pq.size());
+System.out.println(pq.isEmpty());
+pq.addAll(Arrays.asList(50,60));
+System.out.println(pq);
+pq.remove(50);
+System.out.println(pq);
+System.out.println(pq.toArray().length);
+pq.clear();
+System.out.println(pq);
+System.out.println(pq.isEmpty());
+}
+}
+OUTPUT:
+5
+1 2 3 4 5
+[1, 2, 3, 4, 5]
+[1, 2, 3, 4, 5, 30, 40]
+1
+1
+[2, 4, 3, 40, 5, 30]
+[3, 4, 30, 40, 5]
+false
+5
+false
+[3, 4, 30, 40, 5, 50, 60]
+[3, 4, 30, 40, 5, 60]
+6
+[]
+true
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
