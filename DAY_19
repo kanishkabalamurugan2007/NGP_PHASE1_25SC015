@@ -1,1 +1,128 @@
+1.QUEUE WITH LINKED LIST:
 
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+    }
+}
+class Queue{
+    Node rear,front;
+    Queue() {
+        this.front=null;
+        this.rear=null;
+    }
+    void enqueue(int d){
+        Node n=new Node (d);
+        if(rear==null){
+            front =n;
+            rear=n;
+        }else{
+            rear.next=n;
+            rear=n;
+        }
+    }
+    void dequeue() {
+        if(front==null){
+            System.out.println("Queue is Empty");
+        }
+        System.out.println(front.data);
+        front=front.next;
+    }
+        void display() {
+            if(front==null) {
+                System.out.println("Queue is Empty");
+                return;
+            }
+            Node temp=front;
+            while(temp!=null){
+                
+            
+            System.out.println(temp.data+" ");
+            temp=temp.next;
+        }
+    }
+}
+public class Main{
+    public static void main(String []args) {
+        Scanner sc=new Scanner (System.in);
+        Queue q=new Queue();
+        while(true) {
+            System.out.println("1.Dequeue");
+            System.out.println("2.Enqueue");
+            System.out.println("3.Display");
+            System.out.println("4.Exit");
+            int n=sc.nextInt();
+            switch(n) {
+                case 1:
+                int d=sc.nextInt();
+                    q.enqueue(d);
+                break;
+                
+                case 2:
+                    q.dequeue();
+                    break;
+                case 3:
+                    q.display();
+                    break;
+                case 4:
+                    return;
+            }
+            
+        }
+    }
+}
+
+OUTPUT:
+1.Dequeue
+2.Enqueue
+3.Display
+4.Exit
+1
+12
+1.Dequeue
+2.Enqueue
+3.Display
+4.Exit
+1
+13
+1.Dequeue
+2.Enqueue
+3.Display
+4.Exit
+2
+12
+1.Dequeue
+2.Enqueue
+3.Display
+4.Exit
+2
+13
+1.Dequeue
+2.Enqueue
+3.Display
+4.Exit
+3
+Queue is Empty
+1.Dequeue
+2.Enqueue
+3.Display
+4.Exit
+3
+Queue is Empty
+1.Dequeue
+2.Enqueue
+3.Display
+4.Exit
+3
+Queue is Empty
+1.Dequeue
+2.Enqueue
+3.Display
+4.Exit
+4
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+2.
